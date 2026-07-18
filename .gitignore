@@ -1,0 +1,33 @@
+# Secrets / environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Model checkpoints / large binaries
+models/
+dpo_models/
+*.pth
+*.pt
+*.dat
+*.ckpt
+*.safetensors
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Slurm scratch output
+slurm-*.out
+
+# Course submission artifacts / personal notes (kept locally, not published)
+nshreen1_NLP_SSM_hw7.pdf
+hw7.md
+slurm hw7.txt
